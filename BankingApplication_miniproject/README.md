@@ -3,7 +3,7 @@
 ## Project Structure
 
 ```
-BankingApp/
+BankingApp_miniproject/
 ├── src/com/bank/
 │   ├── Main.java
 │   ├── models/         Transaction.java  Account.java  User.java
