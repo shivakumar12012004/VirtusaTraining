@@ -1,0 +1,4 @@
+[14-03-2026 14:09:33] EVENT  | NEW REGISTRATION | User: navin | ID: USR00001 | Account: ACC00002
+[14-03-2026 14:09:47] EVENT  | LOGIN           | User: navin
+[14-03-2026 14:11:02] EVENT  | LOGIN           | User: navin
+[14-03-2026 14:11:09] USER: navin           | ACC: ACC00002 | TXN: TXN00001 | DEPOSIT        | Rs.    1000.00 | BAL: Rs.    2000.00 | Cash deposit
